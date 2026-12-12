@@ -1,5 +1,11 @@
-### Welcome 👋
+<p align="center"><samp>Sibo Zhu / 朱思博　 ·　 SHANGHAI</samp></p>
 
-I'm Sibo (/ˈsiːboʊ/). These days I research alpha strategies at [Innoam Asset Management](https://www.innoam.com/) in Shanghai. I'm also previously CTO and Co-founder of [Cyber Partner AI Inc](https://cyberpartnerai.com/) (Already Left). Previously PhD student at [UofT TRAIL Lab](https://www.trailab.utias.utoronto.ca/), former research assistant at [MIT HAN Lab](https://songhan.mit.edu/), and former perception lead at [MIT Driverless](https://driverless.mit.edu/).
+<h2 align="center">Finding signal in the noise.</h2>
 
-[![Sibo's github stats](https://github-readme-stats.vercel.app/api?username=sibozhu&count_private=true&hide=stars&show_icons=true&theme=cobalt)](http://sibozhu.com)
+<p align="center">I research equity signals at Innoam and build <a href="https://github.com/Sibozhu/ZhiHuman">ZhiHuman (人乎)</a>,<br>an open-source browser extension that checks for signs of AI writing locally.</p>
+
+[![Daily commits to public repositories over the last 14 days](tide.svg)](https://github.com/Sibozhu?tab=overview)
+
+<p align="center">Previously, I led perception at <a href="https://www.sibozhu.com/projects/mit-driverless/">MIT Driverless</a> and co-founded <a href="https://www.sibozhu.com/projects/jifeifei/">Cyber Partner AI</a>.<br>I also teach snowboarding.</p>
+
+<p align="center"><samp><a href="https://www.sibozhu.com/">sibozhu.com</a>　/　<a href="https://www.sibozhu.com/zh/">中文介绍</a>　/　<a href="https://scholar.google.com/citations?user=uV41TTAAAAAJ">Scholar</a></samp></p>
