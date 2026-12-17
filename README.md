@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center">I research equity signals at <a href="https://www.innoam.com/">Innoam</a> and build <a href="https://github.com/Sibozhu/ZhiHuman">ZhiHuman (人乎)</a>,<br>an open-source browser extension that checks for signs of AI writing locally.</p>
+<p align="center">I research equity signals at <a href="https://www.innoam.com/">Inno Asset Management</a> and build <a href="https://github.com/Sibozhu/ZhiHuman">ZhiHuman (人乎)</a>,<br>an open-source browser extension that checks for signs of AI writing locally.</p>
 
 <p align="center">Previously, I led perception at <a href="https://www.sibozhu.com/projects/mit-driverless/">MIT Driverless</a> and co-founded <a href="https://www.sibozhu.com/projects/jifeifei/">Cyber Partner AI</a>.<br>I also teach snowboarding.</p>
 
